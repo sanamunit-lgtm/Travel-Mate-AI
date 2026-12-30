@@ -1,0 +1,5 @@
+streamlit==1.68.0
+crewai[openai,google-genai]==1.15.55
+requests==2.34.2
+folium==0.20.0
+streamlit-folium==0.28.1
